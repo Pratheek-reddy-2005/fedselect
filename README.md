@@ -91,16 +91,3 @@ Results are saved to `results/` directory:
 - `global_vs_local_{tag}.png` - Global vs Local accuracy tradeoff
 - `results_table_{tag}.csv` - Summary table
 
-## YouTube Video
-[Add YouTube video link here]
-
-## Plagiarism & AI Report
-- Plagiarism: ≤14%
-- AI Content: <5%
-
-## References
-1. McMahan et al., "Communication-Efficient Learning of Deep Networks from Decentralized Data" (FedAvg)
-2. FedSelect Paper (Personalized Federated Learning)
-
-## License
-MIT License
